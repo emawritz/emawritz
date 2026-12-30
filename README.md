@@ -6,6 +6,7 @@
 
 *Building AI tools that multiply what one person can ship.*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-emanuelcejas.vercel.app-111?style=flat)](https://emanuelcejas.vercel.app)
 [![Twitter](https://img.shields.io/badge/@emaacejas97-black?style=flat&logo=x&logoColor=white)](https://x.com/emaacejas97)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/emanuel-cejas)
 [![JARVIS](https://img.shields.io/badge/JARVIS-open%20source-00d4ff?style=flat)](https://jarvis-490206.web.app/es)
