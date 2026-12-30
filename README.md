@@ -19,9 +19,9 @@
 
 I'm a self-taught software engineer from Buenos Aires.
 
-No bootcamp. No university. My grandfather taught me that **you can't understand something until you've taken it apart** — so I took everything apart.
+No bootcamp, no mentor. My grandfather taught me that **you can't understand something until you've taken it apart** — so I took everything apart. Today I also study Systems Analysis at UAI.
 
-I started with HTML in 2021. First clients in 2022. First real apps in 2023. By 2024 I was building a full SaaS from scratch, alone.
+I've been coding since 2020: custom software for small businesses first, then Soflex and Softtek (YPF's Upstream app), my own studio Duvaltech in 2025, and since July 2026 Senior Full Stack at UMA Health.
 
 Then AI arrived and changed the game entirely.
 
@@ -52,11 +52,9 @@ No API costs. No cloud dependency. 100% yours.
 
 ## Why I built this for others too
 
-The companies don't want self-taught developers. I know because I've sent the applications.
+There are thousands of skilled self-taught devs who can build, but don't have the credentials on paper.
 
-There are thousands of skilled devs locked out of the market — not because they can't build, but because they don't have the right credentials on paper.
-
-JARVIS is my answer to that. If you can't get hired by a team, become the team. The tools exist. You just need to know how to wire them together.
+JARVIS is my answer to that: one developer with the right tools can work like a team. The tools exist. You just need to know how to wire them together.
 
 Everything I learned building this is open source.
 
@@ -64,7 +62,7 @@ Everything I learned building this is open source.
 
 ## What else I'm building
 
-**LocalCenter** — A business management SaaS for Argentine companies. AFIP integration, SQL Server, Angular. Full stack, end to end, solo. The kind of project that teaches you what no tutorial ever will.
+**LocalCenter** — A management SaaS for Argentine wholesalers and distributors, in production since mid-2025 with 9 paying clients. ARCA e-invoicing (formerly AFIP), SQL Server, Angular. Full stack, end to end, solo — including the VPS. The kind of project that teaches you what no tutorial ever will.
 
 ---
 
@@ -73,7 +71,7 @@ Everything I learned building this is open source.
 | Area | Technologies |
 |------|-------------|
 | Backend | `Node.js` `TypeScript` `SQL Server` |
-| Frontend | `Angular 17` `Svelte 5` `Tailwind` |
+| Frontend | `Angular 19` `Svelte 5` `Tailwind` |
 | Desktop | `Tauri 2` `Rust` |
 | AI | `Claude Code` `multi-agent orchestration` |
 | Infra | `SSH` `Tailscale` `Linux` `Windows` `macOS` |
@@ -97,12 +95,11 @@ Everything I learned building this is open source.
 ## The journey
 
 ```
-2021  →  First HTML/CSS/JS. Learning by breaking things.
-2022  →  First clients. Real deadlines. Real pressure.
-2023  →  TypeScript, databases. First apps people actually used.
-2024  →  Full stack SaaS. Building LocalCenter from scratch.
-2025  →  Claude Code. AI changes how I work. Forever.
-2026  →  Rust. JARVIS. 4 machines. 1 developer. Team output.
+2020  →  First code. Custom software for small businesses.
+2021  →  Soflex. Full stack apps in Angular + Node.js.
+2024  →  Systems Analysis at UAI. Building LocalCenter.
+2025  →  Softtek (YPF Upstream). Duvaltech. LocalCenter goes live.
+2026  →  UMA Health. JARVIS. Top 200 at the Kaszek × Anthropic hackathon.
 ```
 
 ---
